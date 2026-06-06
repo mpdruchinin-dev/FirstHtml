@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif; /* Семейство шрифтов */
+    font-size: 28px; /* Размер основного шрифта в <p></p> */
+    background-color: #eaf4ff; /* Светло-голубой фон страницы */
+    color: #1f3a5f; /* Тёмно-синий цвет основного текста */
+}
+
+@keyframes color-change {
+    0%   { color: blue; } /* Начальный цвет */
+    50%  { color: red; }  /* Цвет в середине анимации */
+    100% { color: blue; } /* Возврат к начальному цвету */
+}
+
+h1 {
+    animation: color-change 3s infinite; /* Анимация заголовка */
+}
